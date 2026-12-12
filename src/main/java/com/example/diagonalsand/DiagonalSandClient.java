@@ -25,7 +25,7 @@ public class DiagonalSandClient implements ClientModInitializer {
 
     private static final int RADIUS = 4;          // etrafta kaç blok tarasın
     private static final double REACH = 4.5;      // en fazla erişim mesafesi
-    private static final int DELAY_TICKS = 2;     // iki koyuş arası bekleme (sunucu için yavaş tut)
+    private static final int DELAY_TICKS = 4;     // iki koyuş arası bekleme (sunucu için yavaş tut)
 
     private static KeyMapping toggleKey;
     private static boolean enabled = false;
